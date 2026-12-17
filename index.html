@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <title>겨울개강 안내</title>
+    <script>
+        const winterLanding = new URL('https://olympiadedu.github.io/202612_winter_landing/');
+        winterLanding.search = window.location.search;
+        if ([...winterLanding.searchParams.keys()].some(name => name.startsWith('utm_'))) {
+            winterLanding.searchParams.set('utm_campaign', '2026winter');
+        } else {
+            winterLanding.search = '';
+        }
+        window.location.replace(winterLanding.href);
+    </script>
+</head>
+<body>
+    <a href="https://olympiadedu.github.io/202612_winter_landing/">겨울개강 안내로 이동</a>
+</body>
+</html>
